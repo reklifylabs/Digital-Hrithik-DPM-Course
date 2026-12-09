@@ -1,60 +1,57 @@
-# 📘 Digital Product Mastery – Complete Course Notes
-
-## Introduction
-
-Welcome to my **Digital Product Mastery** course documentation, completely taught by **Hrithik Choudhary (Digital Hrithik)**.
-
-This repository contains my personal learning notes, concepts, strategies, and key takeaways from the Digital Product Mastery course.
-
-The course covers the complete journey of building and selling digital products — starting from understanding digital products and product research to creation, pricing, bonus development, landing page designing, payment integration, automation, and finally launching Meta Ads campaigns.
-
-All chapters are documented separately to keep the notes organized, easy to navigate, and useful for future reference.
+# 🎓 Digital Product Mastery
+### Complete Course Notes & Learning Documentation
 
 ---
 
-## 📚 Course Chapters
+## 📘 About This Course
 
-| Chapter | Topic | Notes |
-|---|---|---|
-| Chapter 01 | Digital Product Fundamentals | [View Notes](./Chapter-01-Digital-Product-Fundamentals/README.md) |
-| Chapter 02 | Digital Products Reselling Rights | [View Notes](./Chapter-02-Digital-Products-Reselling-Rights/README.md) |
-| Chapter 03 | Product Research and Creation | [View Notes](./Chapter-03-Product-Research-and-Creation/README.md) |
-| Chapter 04 | How to Create Digital Products Using AI | [View Notes](./Chapter-04-Create-Digital-Products-Using-AI/README.md) |
-| Chapter 05 | Digital Product Finalization and Pricing Strategy | [View Notes](./Chapter-05-Product-Finalization-and-Pricing-Strategy/README.md) |
-| Chapter 06 | Digital Product Bonus Creation | [View Notes](./Chapter-06-Digital-Product-Bonus-Creation/README.md) |
-| Chapter 07 | Product Image and Mockup Designing | [View Notes](./Chapter-07-Product-Image-and-Mockup-Designing/README.md) |
-| Chapter 08 | Landing Page Overview | [View Notes](./Chapter-08-Landing-Page-Overview/README.md) |
-| Chapter 09 | Copywriting Mastery | [View Notes](./Chapter-09-Copywriting-Mastery/README.md) |
-| Chapter 10 | Landing Page Designing | [View Notes](./Chapter-10-Landing-Page-Designing/README.md) |
-| Chapter 11 | Checkout Page, Thank You Page, and Automation | [View Notes](./Chapter-11-Checkout-Thank-You-Page-and-Automation/README.md) |
-| Chapter 12 | Domain, Hosting, and Payment Gateway | [View Notes](./Chapter-12-Domain-Hosting-and-Payment-Gateway/README.md) |
-| Chapter 13 | Meta Ads – Scratch to Launch | [View Notes](./Chapter-13-Meta-Ads-Scratch-to-Launch/README.md) |
+**Digital Product Mastery** is a comprehensive course taught by **Hrithik Choudhary (Digital Hrithik)**.
+
+This repository contains my personal learning notes, organized chapter by chapter, covering the concepts and practical knowledge taught throughout the course.
+
+The documentation is structured to make every topic easy to understand, navigate, and revisit whenever needed.
+
+## 📚 Course Curriculum
+
+The course is organized into the following 13 chapters:
+
+| No. | Chapter |
+|:---:|---|
+| 01 | [Digital Product Fundamentals](./Chapter-01-Digital-Product-Fundamentals/README.md) |
+| 02 | [Digital Products Reselling Rights](./Chapter-02-Digital-Products-Reselling-Rights/README.md) |
+| 03 | [Product Research and Creation](./Chapter-03-Product-Research-and-Creation/README.md) |
+| 04 | [How to Create Digital Product Using AI](./Chapter-04-Create-Digital-Products-Using-AI/README.md) |
+| 05 | [Digital Product Finalization and Pricing Strategy](./Chapter-05-Product-Finalization-and-Pricing-Strategy/README.md) |
+| 06 | [Digital Product Bonus Creation](./Chapter-06-Digital-Product-Bonus-Creation/README.md) |
+| 07 | [Product Image and Mockup Designing](./Chapter-07-Product-Image-and-Mockup-Designing/README.md) |
+| 08 | [Landing Page Overview](./Chapter-08-Landing-Page-Overview/README.md) |
+| 09 | [Copywriting Mastery](./Chapter-09-Copywriting-Mastery/README.md) |
+| 10 | [Landing Page Designing](./Chapter-10-Landing-Page-Designing/README.md) |
+| 11 | [Checkout Page, Thank You Page, and Automation](./Chapter-11-Checkout-Thank-You-Page-and-Automation/README.md) |
+| 12 | [Domain, Hosting, and Payment Gateway](./Chapter-12-Domain-Hosting-and-Payment-Gateway/README.md) |
+| 13 | [Meta Ads — Scratch to Launch](./Chapter-13-Meta-Ads-Scratch-to-Launch/README.md) |
 
 ---
 
-## 🎯 Course Learning Objective
+## 🎯 Learning Objective
 
-To understand the complete process of creating, preparing, and selling digital products online — from the initial idea to the final advertising and sales launch.
-
----
+To document and organize the concepts taught in Digital Product Mastery into a structured reference that can be revisited for learning, implementation, and future reference.
 
 ## 👨‍🏫 Course Instructor
 
-**Hrithik Choudhary (Digital Hrithik)**
+**Hrithik Choudhary**  
+*Digital Hrithik*
 
 ---
 
-## 📌 Documentation Structure
+## 🗂️ Documentation Structure
 
-Each chapter has its own folder and `README.md` file.
+Each chapter has its own dedicated folder containing a `README.md` file.
 
-This structure keeps the repository:
-
-- Organized chapter by chapter.
-- Easy to navigate.
-- Simple to maintain and update.
-- Useful for future learning and revision.
+This keeps the repository organized, makes individual topics easy to access, and allows the documentation to grow chapter by chapter.
 
 ---
 
-**Note:** These are my personal learning notes based on the Digital Product Mastery course. All notes will be documented chapter by chapter as I progress through the repository.
+> **Note:** These are personal learning notes based on the Digital Product Mastery course. The content will be documented chapter by chapter as taught in the course.
+
+**Happy Learning! 🚀**
